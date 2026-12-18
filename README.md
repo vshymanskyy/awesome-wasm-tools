@@ -129,7 +129,9 @@ A collection of useful, language-agnostic WebAssembly development tools.
 - **wasm3-strace** | [wapm](https://wapm.io/package/vshymanskyy/wasm3), [repo](https://github.com/wasm3/wasm3)  
   Structured, seamless tracing of arbitrary WebAssembly/WASI execution.
 
-- **Wasabi** | [home](http://wasabi.software-lab.org/), [repo](https://github.com/danleh/wasabi)  
+- **Wasabi** | [home](http://wasabi.software-lab.org/), [repo](https://github.com/danleh/wasabi)
+- **Forkwake** | [repo](https://github.com/nazeeh111/Forkwake)
+  Fork live JavaScript and WebAssembly continuations at named decision points and search alternate execution futures (MIT).  
   "WebAssembly analysis using binary instrumentation", a dynamic analysis framework.
 
 - **wasmsign2** | [repo](https://github.com/wasm-signatures/wasmsign2)  

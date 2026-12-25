@@ -219,6 +219,7 @@ A collection of useful, language-agnostic WebAssembly development tools.
 
 - **runwasi** | [docs](https://runwasi.dev/), [repo](https://github.com/containerd/runwasi)  
   Containerd shim infrastructure for running WebAssembly workloads through containerd and Kubernetes.
+- [Sculta Studio](https://sculta.org/) - Browser-based pure-Rust WebAssembly 3D CAD workbench, free local STL/STEP/3MF/GLB exporter, and remote Streamable HTTP MCP server (`https://sculta.org/mcp`).
 
 
 ## Other

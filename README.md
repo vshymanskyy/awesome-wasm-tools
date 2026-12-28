@@ -161,6 +161,7 @@ A collection of useful, language-agnostic WebAssembly development tools.
 
 ## Tool development
 
+- **BloodKit** | [repo](https://github.com/z99wE/BloodKit)  \n  Language-agnostic release validation for Wasm npm modules: CLI + GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, and CI release validation (MIT).
 - **Tool Conventions** | [docs](https://github.com/WebAssembly/tool-conventions)  
   Documents describing conventions useful for coordinating interoperability between wasm-related tools.
 
